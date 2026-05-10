@@ -8,6 +8,8 @@
 /fandol/**
 /smiley-sans/**
 
+result
+
 .font-sync-*/
 .ruff_cache/
 .venv/

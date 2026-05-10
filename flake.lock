@@ -1,0 +1,45 @@
+{
+  "nodes": {
+    "font-artifacts": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1778394168,
+        "narHash": "sha256-gVyifnosl3ug6UwksqsvcZIA1em1/edYd1rrPdw+VJY=",
+        "owner": "typst-lab",
+        "repo": "fonts",
+        "rev": "809ce0797a08e775ac3e7a6f42fbc226eaf2ee4f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "typst-lab",
+        "ref": "fonts",
+        "repo": "fonts",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1777954456,
+        "narHash": "sha256-hGdgeU2Nk87RAuZyYjyDjFL6LK7dAZN5RE9+hrDTkDU=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "549bd84d6279f9852cae6225e372cc67fb91a4c1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "font-artifacts": "font-artifacts",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

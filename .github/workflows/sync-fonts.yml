@@ -24,19 +24,10 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Fetch font artifact branch (if it exists)
-        run: |
-          git fetch --no-tags --depth=50 origin refs/heads/fonts:refs/remotes/origin/fonts || true
-
       - uses: astral-sh/setup-uv@v7
         with:
           version: latest
           python-version: "3.13"
-
-      - name: Configure git identity
-        run: |
-          git config --global user.name "GitHub Actions"
-          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
       - name: Sync upstream fonts
         run: uv run --python 3.13 --script scripts/sync-fonts.py --commit --push
@@ -44,3 +35,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TARGET_BRANCH: main
           FONT_ARTIFACT_BRANCH: fonts
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com

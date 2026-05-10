@@ -320,7 +320,7 @@ def commit_split(synced: list[dict[str, Any]], *, push: bool) -> None:
         font_cmd = ["commit-tree", font_tree]
         if font_parent:
             font_cmd.extend(["-p", font_parent])
-        font_cmd.extend(["-m", "chore: sync official font binaries"])
+        font_cmd.extend(["-m", "🔧 chore: sync official font binaries"])
         font_commit = git_output(font_cmd)
         print(f"Font commit {font_commit} ({artifact_branch}: managed directories only).")
         if push:
@@ -446,10 +446,4 @@ def git(args: list[str]) -> None:
 
 
 if __name__ == "__main__":
-    try:
-        main()
-    except KeyboardInterrupt:
-        raise
-    except Exception as error:
-        print(f"error: {error}", file=sys.stderr)
-        raise SystemExit(1) from error
+    main()
