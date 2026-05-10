@@ -1,0 +1,140 @@
+{
+  "font_stacks": {
+    "en": [
+      "Lora",
+      "Source Han Serif SC",
+      "Source Han Sans CN",
+      "Maple Mono NF CN"
+    ],
+    "zh-CN": [
+      "Source Han Serif SC",
+      "Source Han Sans CN",
+      "LXGW WenKai",
+      "Maple Mono NF CN"
+    ]
+  },
+  "managed_fonts": [
+    {
+      "destination": "SourceHanSansCN",
+      "downloaded_sha256": "3a769d1b082ebd813cdb4c06ea57d29b340bce548edcc8e61976b78ca28e6236",
+      "family": "Source Han Sans CN",
+      "id": "source-han-sans-cn",
+      "source": {
+        "asset": "19_SourceHanSansCN.zip",
+        "asset_digest": "sha256:3a769d1b082ebd813cdb4c06ea57d29b340bce548edcc8e61976b78ca28e6236",
+        "asset_size": 50700226,
+        "asset_url": "https://github.com/adobe-fonts/source-han-sans/releases/download/2.005R/19_SourceHanSansCN.zip",
+        "release_url": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.005R",
+        "repo": "adobe-fonts/source-han-sans",
+        "tag": "2.005R",
+        "type": "github_release_asset"
+      }
+    },
+    {
+      "destination": "SourceHanSerifSC",
+      "downloaded_sha256": "8f633642eedf9bf23ab3336faa3d03ce1b56c14d654cd25752bc829c05f79f0d",
+      "family": "Source Han Serif SC",
+      "id": "source-han-serif-sc",
+      "source": {
+        "asset": "09_SourceHanSerifSC.zip",
+        "asset_digest": null,
+        "asset_size": 138632153,
+        "asset_url": "https://github.com/adobe-fonts/source-han-serif/releases/download/2.003R/09_SourceHanSerifSC.zip",
+        "release_url": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+        "repo": "adobe-fonts/source-han-serif",
+        "tag": "2.003R",
+        "type": "github_release_asset"
+      }
+    },
+    {
+      "destination": "LxgwWenKai",
+      "downloaded_sha256": "3b596205423d838ccd0965bfa2c7e8b6ebcb9d9284e1809e234ad1d5f441adef",
+      "family": "LXGW WenKai",
+      "id": "lxgw-wenkai",
+      "source": {
+        "asset": "lxgw-wenkai-v1.522.zip",
+        "asset_digest": "sha256:3b596205423d838ccd0965bfa2c7e8b6ebcb9d9284e1809e234ad1d5f441adef",
+        "asset_size": 80658818,
+        "asset_url": "https://github.com/lxgw/LxgwWenKai/releases/download/v1.522/lxgw-wenkai-v1.522.zip",
+        "release_url": "https://github.com/lxgw/LxgwWenKai/releases/tag/v1.522",
+        "repo": "lxgw/LxgwWenKai",
+        "tag": "v1.522",
+        "type": "github_release_asset"
+      }
+    },
+    {
+      "destination": "Lora",
+      "family": "Lora",
+      "id": "lora",
+      "source": {
+        "commit": "186331d77cc99caaa9c3b52391fd2b519c9e1ee8",
+        "commit_date": "2026-04-24T06:12:59Z",
+        "commit_url": "https://github.com/google/fonts/commit/186331d77cc99caaa9c3b52391fd2b519c9e1ee8",
+        "files": [
+          {
+            "download_url": "https://raw.githubusercontent.com/google/fonts/186331d77cc99caaa9c3b52391fd2b519c9e1ee8/ofl/lora/DESCRIPTION.en_us.html",
+            "name": "DESCRIPTION.en_us.html",
+            "sha256": "3ba8825abe6ad0e7c859f383d747c06163744accd2910311d8f1f38fa693a2cc",
+            "size": 672
+          },
+          {
+            "download_url": "https://raw.githubusercontent.com/google/fonts/186331d77cc99caaa9c3b52391fd2b519c9e1ee8/ofl/lora/FONTLOG.txt",
+            "name": "FONTLOG.txt",
+            "sha256": "9e1799f449c237b91601cbb7f6b9666af30a343f45249efb033d70ffa92d0a2d",
+            "size": 2591
+          },
+          {
+            "download_url": "https://raw.githubusercontent.com/google/fonts/186331d77cc99caaa9c3b52391fd2b519c9e1ee8/ofl/lora/Lora-Italic%5Bwght%5D.ttf",
+            "name": "Lora-Italic[wght].ttf",
+            "sha256": "22d8d8854b53807aa664ca34f2031a9ed57a1d0dea296b8b96cdd3aad937a2b3",
+            "size": 221232
+          },
+          {
+            "download_url": "https://raw.githubusercontent.com/google/fonts/186331d77cc99caaa9c3b52391fd2b519c9e1ee8/ofl/lora/Lora%5Bwght%5D.ttf",
+            "name": "Lora[wght].ttf",
+            "sha256": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7",
+            "size": 212196
+          },
+          {
+            "download_url": "https://raw.githubusercontent.com/google/fonts/186331d77cc99caaa9c3b52391fd2b519c9e1ee8/ofl/lora/METADATA.pb",
+            "name": "METADATA.pb",
+            "sha256": "6d9e38cc8926e903359a1c4c358fd2e71864f422aae9550d0d9a2ae0c62ddb8d",
+            "size": 1349
+          },
+          {
+            "download_url": "https://raw.githubusercontent.com/google/fonts/186331d77cc99caaa9c3b52391fd2b519c9e1ee8/ofl/lora/OFL.txt",
+            "name": "OFL.txt",
+            "sha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716",
+            "size": 4423
+          },
+          {
+            "download_url": "https://raw.githubusercontent.com/google/fonts/186331d77cc99caaa9c3b52391fd2b519c9e1ee8/ofl/lora/upstream_info.md",
+            "name": "upstream_info.md",
+            "sha256": "82f037441a03245286fd415067b889a1b94433a5387790dbc0506ea1f511f651",
+            "size": 6461
+          }
+        ],
+        "path": "ofl/lora",
+        "repo": "google/fonts",
+        "type": "google_fonts_folder"
+      }
+    },
+    {
+      "destination": "MapleMonoNF-CN",
+      "downloaded_sha256": "ab88522932cf4015dffeaef6dedc59a22a5fefecdcc6e583d9fcd997da5b7cac",
+      "family": "Maple Mono NF CN",
+      "id": "maple-mono-nf-cn",
+      "source": {
+        "asset": "MapleMono-NF-CN-unhinted.zip",
+        "asset_digest": "sha256:ab88522932cf4015dffeaef6dedc59a22a5fefecdcc6e583d9fcd997da5b7cac",
+        "asset_size": 158916064,
+        "asset_url": "https://github.com/subframe7536/maple-font/releases/download/v7.9/MapleMono-NF-CN-unhinted.zip",
+        "release_url": "https://github.com/subframe7536/maple-font/releases/tag/v7.9",
+        "repo": "subframe7536/maple-font",
+        "tag": "v7.9",
+        "type": "github_release_asset"
+      }
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,46 @@
+name: Sync official fonts
+
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    # Mondays 12:23 Asia/Shanghai.
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-fonts-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Fetch font artifact branch (if it exists)
+        run: |
+          git fetch --no-tags --depth=50 origin refs/heads/fonts:refs/remotes/origin/fonts || true
+
+      - uses: astral-sh/setup-uv@v7
+        with:
+          version: latest
+          python-version: "3.13"
+
+      - name: Configure git identity
+        run: |
+          git config --global user.name "GitHub Actions"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Sync upstream fonts
+        run: uv run --python 3.13 --script scripts/sync-fonts.py --commit --push
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TARGET_BRANCH: main
+          FONT_ARTIFACT_BRANCH: fonts

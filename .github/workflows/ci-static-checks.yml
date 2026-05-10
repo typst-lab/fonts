@@ -1,0 +1,33 @@
+name: "CI - Static Checks"
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-static-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  static:
+    name: static
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: astral-sh/setup-uv@v7
+        with:
+          version: latest
+          python-version: "3.13"
+
+      - name: Ruff
+        run: |
+          uvx ruff check scripts/sync-fonts.py
+          uvx ruff format --check scripts/sync-fonts.py
+
+      - uses: j178/prek-action@v2
