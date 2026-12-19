@@ -1,6 +1,7 @@
+default_install_hook_types = ["pre-commit", "commit-msg"]
+
 [[repos]]
-repo = "https://github.com/pre-commit/pre-commit-hooks"
-rev = "v6.0.0"
+repo = "builtin"
 hooks = [
   { id = "check-added-large-files" },
   { id = "check-case-conflict" },
@@ -16,30 +17,44 @@ hooks = [
 
 [[repos]]
 repo = "https://github.com/tombi-toml/tombi-pre-commit"
-rev = "v0.7.27"
+rev = "v1.9.0"
 hooks = [
-  { id = "tombi-format", exclude = '^pnpm-lock\.yaml$' },
+  { id = "tombi-format" },
   { id = "tombi-lint" },
 ]
 
 [[repos]]
 repo = "https://github.com/rvben/rumdl-pre-commit"
-rev = "v0.1.63"
+rev = "v0.3.0"
 hooks = [
-  { id = "rumdl-fmt", exclude = '^\.github/styles/' },
+  { id = "rumdl-fmt" },
 ]
 
 [[repos]]
-repo = "https://github.com/rhysd/actionlint"
-rev = "v1.7.12"
+repo = "local"
 hooks = [
-  { id = "actionlint" },
+  {
+    id = "jactionlint",
+    name = "GitHub Actions correctness and security",
+    entry = "jactionlint --no-online --shellcheck=shellcheck",
+    language = "python",
+    additional_dependencies = ["jactionlint==2.4.0", "shellcheck-py==0.11.0.1"],
+    pass_filenames = false,
+    files = '^(\.github/|(.*/)?action\.ya?ml$|prek\.toml$)',
+    stages = ["pre-commit"],
+  },
 ]
 
 [[repos]]
-repo = "https://github.com/zrr1999/zendev"
-rev = "v0.0.6"
+repo = "https://github.com/zizmorcore/zizmor-pre-commit"
+rev = "v1.31.1"
 hooks = [
-  { id = "zendev-commit-msg" },
+  { id = "zizmor", args = ["--offline", "--strict-collection", "--min-severity", "medium"], files = '^\.github/(?:workflows/.*\.ya?ml|actions/.*/action\.ya?ml)$', stages = ["pre-commit"] },
 ]
 
+[[repos]]
+repo = "https://github.com/zendev-lab/zendev"
+rev = "66d020624b6d3e318c3e5c26acab29458998b74d"  # frozen: v0.6.0
+hooks = [
+  { id = "zendev-message-check", args = ["--profile", "zendev"], stages = ["commit-msg"] },
+]
