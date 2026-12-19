@@ -1,11 +1,17 @@
-## Summary
+## 动机
 
-Describe the change in 2-5 bullets.
+<!-- 要新增/更新哪些字体来源，还是调整 font-sources.json、同步脚本或 Nix/发布流程？ -->
 
-## Validation
+## 解决方案
 
-List the commands, checks, or CI evidence that validate this PR.
+<!-- 具体改动了 font-sources.json、scripts/ 同步逻辑还是授权文件，以及对下游 Typst 项目拉取 fonts 分支资产的影响是什么？ -->
 
-## Notes
+<!-- pr-body:optional -->
+## 说明
 
-Add any context that helps reviewers focus on the important details.
+<!-- 字体许可证合规说明、上游版本/哈希变化、分支同步注意事项或回滚方式。若无相关内容，可省略本节。 -->
+
+<!-- pr-body:optional -->
+## 后续工作
+
+<!-- 描述明确不在本 PR 内、但建议继续推进的字体或同步流程优化。若无后续工作，可省略。不要写当前 PR 的 Draft/CI/merge 状态。 -->
