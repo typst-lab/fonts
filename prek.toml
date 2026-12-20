@@ -1,0 +1,45 @@
+default_install_hook_types = ["pre-commit", "commit-msg"]
+
+[[repos]]
+repo = "builtin"
+hooks = [
+  { id = "check-added-large-files" },
+  { id = "check-case-conflict" },
+  { id = "check-executables-have-shebangs" },
+  { id = "check-yaml" },
+  { id = "check-json" },
+  { id = "check-merge-conflict" },
+  { id = "destroyed-symlinks" },
+  { id = "end-of-file-fixer" },
+  { id = "mixed-line-ending" },
+  { id = "trailing-whitespace" },
+]
+
+[[repos]]
+repo = "https://github.com/tombi-toml/tombi-pre-commit"
+rev = "v1.9.0"
+hooks = [
+  { id = "tombi-format" },
+  { id = "tombi-lint" },
+]
+
+[[repos]]
+repo = "https://github.com/rvben/rumdl-pre-commit"
+rev = "v0.3.0"
+hooks = [
+  { id = "rumdl-fmt" },
+]
+
+[[repos]]
+repo = "https://github.com/zizmorcore/zizmor-pre-commit"
+rev = "v1.31.1"
+hooks = [
+  { id = "zizmor", args = ["--offline", "--strict-collection", "--min-severity", "medium"], files = '^\.github/(?:workflows/.*\.ya?ml|actions/.*/action\.ya?ml)$', stages = ["pre-commit"] },
+]
+
+[[repos]]
+repo = "https://github.com/zendev-lab/zendev"
+rev = "66d020624b6d3e318c3e5c26acab29458998b74d"  # frozen: v0.6.0
+hooks = [
+  { id = "zendev-message-check", args = ["--profile", "zendev"], stages = ["commit-msg"] },
+]
