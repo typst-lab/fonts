@@ -1,0 +1,15 @@
+# Font payloads live on branch `fonts` (managed families + legacy bundles tracked only there).
+/SourceHanSansCN/**
+/SourceHanSerifSC/**
+/LxgwWenKai/**
+/Lora/**
+/MapleMonoNF-CN/**
+/Hack/**
+/fandol/**
+/smiley-sans/**
+
+result
+
+.font-sync-*/
+.ruff_cache/
+.venv/
